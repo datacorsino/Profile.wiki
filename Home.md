@@ -1,6 +1,6 @@
 ## Bem-vindo ao meu perfil no GitHub! 
 
-Meu nome é Luis Gustavo Corsino, sou um profissional de dados com experiência intermediária em PL/SQL, habilidades básicas em Python e Excel intermediário, bem como experiência no processo de ETL e nas linguagens DML e DDL.
+Meu nome é Luis Gustavo Corsino, sou um profissional de dados com experiência básica em Power BI, habilidade intermediária em PL/SQL, habilidades básicas em Python e Excel intermediário, bem como experiência no processo de ETL e nas linguagens DML e DDL.
 
 Estou atualmente em busca de aprimorar minhas habilidades em desenvolvimento web, incluindo JavaScript, HTML, CSS e Angular. 
 
@@ -12,7 +12,7 @@ Além disso, estou atualmente em busca de oportunidades como Analista de Dados J
 
 Estou animado para aplicar minhas habilidades e experiências em ambientes empresariais orientados ao cliente e colaborativos. Convido você a verificar meu perfil e portfólio no GitHub para saber mais sobre meus projetos e contribuições anteriores. 
 
-Obrigado por visitar o meu perfil
+Obrigado por visitar o meu perfil!
     <div>
         <a href="https://github.com/datacorsino">
             <img height="180em" src="https://github-readme-stats.vercel.app/api?username=datacorsino&show_icons=true&theme=dracula" alt="profile">
